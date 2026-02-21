@@ -1,0 +1,6 @@
+if SHIELD_CHARYBDIS_CUSTOM_LEFT || SHIELD_CHARYBDIS_CUSTOM_RIGHT
+
+config ZMK_KEYBOARD_NAME
+    default "Charybdis 4x6"
+
+endif
